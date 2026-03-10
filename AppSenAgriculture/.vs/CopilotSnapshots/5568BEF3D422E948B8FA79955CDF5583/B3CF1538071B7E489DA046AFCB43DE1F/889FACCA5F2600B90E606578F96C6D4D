@@ -1,0 +1,515 @@
+﻿using System;
+using System.Drawing;
+using System.Windows.Forms;
+using AppSenAgriculture.Helper;
+using AppSenAgriculture.Models;
+
+namespace AppSenAgriculture.Views.Templates
+{
+    /// <summary>
+    /// Template de formulaire avec design moderne
+    /// Copiez ce fichier et adaptez-le pour vos nouveaux formulaires
+    /// </summary>
+    public partial class frmTemplate : Form
+    {
+        // ===========================
+        // SECTION 1 : CONSTRUCTEUR
+        // ===========================
+        
+        public frmTemplate()
+        {
+            InitializeComponent();
+            AppliquerTheme();  // IMPORTANT : Appeler après InitializeComponent()
+        }
+
+        // ===========================
+        // SECTION 2 : APPLICATION DU THÈME
+        // ===========================
+        
+        /// <summary>
+        /// Applique le thème moderne à tous les contrôles du formulaire
+        /// </summary>
+        private void AppliquerTheme()
+        {
+            // 1. Appliquer le thème général au formulaire
+            ThemeManager.ApplyFormTheme(this);
+            
+            // 2. Styler les boutons (adapter selon vos besoins)
+            // Bouton principal (action positive)
+            if (btnAjouter != null)
+                ThemeManager.StyleButton(btnAjouter, ButtonType.Primary);
+            
+            // Bouton secondaire (action neutre)
+            if (btnModifier != null)
+                ThemeManager.StyleButton(btnModifier, ButtonType.Secondary);
+            
+            // Bouton de suppression (action destructive)
+            if (btnSupprimer != null)
+                ThemeManager.StyleButton(btnSupprimer, ButtonType.Danger);
+            
+            // Bouton d'avertissement
+            if (btnAvertissement != null)
+                ThemeManager.StyleButton(btnAvertissement, ButtonType.Warning);
+            
+            // Bouton de succès/confirmation
+            if (btnValider != null)
+                ThemeManager.StyleButton(btnValider, ButtonType.Success);
+            
+            // 3. Styler les TextBox
+            // Ajoutez tous vos textbox ici
+            /*
+            ThemeManager.StyleTextBox(txtNom);
+            ThemeManager.StyleTextBox(txtPrenom);
+            ThemeManager.StyleTextBox(txtEmail);
+            ThemeManager.StyleTextBox(txtTelephone);
+            */
+            
+            // 4. Styler les ComboBox
+            /*
+            ThemeManager.StyleComboBox(cbbCategorie);
+            ThemeManager.StyleComboBox(cbbType);
+            */
+            
+            // 5. Styler les Labels
+            // Label titre principal
+            /*
+            ThemeManager.StyleLabel(lblTitrePrincipal, LabelType.Title);
+            */
+            
+            // Label sous-titre
+            /*
+            ThemeManager.StyleLabel(lblSousTitre, LabelType.Subtitle);
+            */
+            
+            // Labels de champs (en-têtes)
+            /*
+            ThemeManager.StyleLabel(label1, LabelType.Header);
+            ThemeManager.StyleLabel(label2, LabelType.Header);
+            ThemeManager.StyleLabel(label3, LabelType.Header);
+            */
+            
+            // 6. Styler le DataGridView (si présent)
+            /*
+            ThemeManager.StyleDataGridView(dgData);
+            */
+            
+            // 7. Styler les GroupBox (si présents)
+            /*
+            groupBox1.BackColor = ThemeManager.PanelColor;
+            groupBox1.ForeColor = ThemeManager.TextColor;
+            groupBox1.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            */
+            
+            // 8. Créer des panels stylisés (optionnel)
+            /*
+            Panel pnlFormulaire = ThemeManager.CreateStyledPanel();
+            pnlFormulaire.Location = new Point(20, 60);
+            pnlFormulaire.Size = new Size(400, 500);
+            this.Controls.Add(pnlFormulaire);
+            */
+            
+            // 9. Ajouter une barre de titre (optionnel)
+            /*
+            Panel titleBar = ThemeManager.CreateTitleBar("Titre du Formulaire");
+            this.Controls.Add(titleBar);
+            titleBar.BringToFront();
+            */
+        }
+
+        // ===========================
+        // SECTION 3 : ÉVÉNEMENTS DE CHARGEMENT
+        // ===========================
+        
+        private void frmTemplate_Load(object sender, EventArgs e)
+        {
+            // Initialiser vos données ici
+            ChargerDonnees();
+        }
+
+        // ===========================
+        // SECTION 4 : MÉTHODES DE GESTION DES DONNÉES
+        // ===========================
+        
+        /// <summary>
+        /// Charge les données initiales du formulaire
+        /// </summary>
+        private void ChargerDonnees()
+        {
+            try
+            {
+                using (BdSenAgricultureContext db = new BdSenAgricultureContext())
+                {
+                    // Exemple : Charger des données dans un DataGridView
+                    /*
+                    dgData.DataSource = db.votreTable.ToList();
+                    */
+                    
+                    // Exemple : Remplir une ComboBox
+                    /*
+                    cbbCategorie.DataSource = db.categories.ToList();
+                    cbbCategorie.DisplayMember = "LibelleCategorie";
+                    cbbCategorie.ValueMember = "IdCategorie";
+                    */
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    $"Erreur lors du chargement des données : {ex.Message}",
+                    "Erreur",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error
+                );
+            }
+        }
+
+        /// <summary>
+        /// Réinitialise le formulaire
+        /// </summary>
+        private void ReinitialiserFormulaire()
+        {
+            // Vider tous les champs
+            /*
+            txtNom.Clear();
+            txtPrenom.Clear();
+            txtEmail.Clear();
+            */
+            
+            // Recharger les données
+            ChargerDonnees();
+            
+            // Mettre le focus sur le premier champ
+            // txtNom.Focus();
+        }
+
+        // ===========================
+        // SECTION 5 : VALIDATION DES DONNÉES
+        // ===========================
+        
+        /// <summary>
+        /// Valide les champs du formulaire
+        /// </summary>
+        /// <returns>True si tous les champs sont valides</returns>
+        private bool ValiderChamps()
+        {
+            // Exemple de validation de champs obligatoires
+            /*
+            if (string.IsNullOrWhiteSpace(txtNom.Text))
+            {
+                MessageBox.Show(
+                    "Le nom est obligatoire.",
+                    "Validation",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+                txtNom.Focus();
+                return false;
+            }
+
+            if (string.IsNullOrWhiteSpace(txtEmail.Text))
+            {
+                MessageBox.Show(
+                    "L'email est obligatoire.",
+                    "Validation",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+                txtEmail.Focus();
+                return false;
+            }
+
+            // Validation format email
+            if (!txtEmail.Text.Contains("@"))
+            {
+                MessageBox.Show(
+                    "L'email n'est pas valide.",
+                    "Validation",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+                txtEmail.Focus();
+                return false;
+            }
+            */
+            
+            return true;
+        }
+
+        // ===========================
+        // SECTION 6 : ÉVÉNEMENTS DES BOUTONS
+        // ===========================
+        
+        /// <summary>
+        /// Bouton Ajouter - Ajoute un nouvel enregistrement
+        /// </summary>
+        private void btnAjouter_Click(object sender, EventArgs e)
+        {
+            // Valider les champs
+            if (!ValiderChamps())
+                return;
+
+            try
+            {
+                using (BdSenAgricultureContext db = new BdSenAgricultureContext())
+                {
+                    // Exemple : Créer un nouvel objet
+                    /*
+                    var nouvelObjet = new VotreClasse
+                    {
+                        Nom = txtNom.Text,
+                        Prenom = txtPrenom.Text,
+                        Email = txtEmail.Text
+                    };
+                    
+                    db.votreTable.Add(nouvelObjet);
+                    db.SaveChanges();
+                    */
+                    
+                    MessageBox.Show(
+                        "Enregistrement ajouté avec succès !",
+                        "Succès",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information
+                    );
+                    
+                    ReinitialiserFormulaire();
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    $"Erreur lors de l'ajout : {ex.Message}",
+                    "Erreur",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error
+                );
+            }
+        }
+
+        /// <summary>
+        /// Bouton Modifier - Modifie l'enregistrement sélectionné
+        /// </summary>
+        private void btnModifier_Click(object sender, EventArgs e)
+        {
+            // Vérifier qu'une ligne est sélectionnée
+            /*
+            if (dgData.CurrentRow == null)
+            {
+                MessageBox.Show(
+                    "Veuillez sélectionner un enregistrement à modifier.",
+                    "Information",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information
+                );
+                return;
+            }
+            */
+
+            // Valider les champs
+            if (!ValiderChamps())
+                return;
+
+            try
+            {
+                using (BdSenAgricultureContext db = new BdSenAgricultureContext())
+                {
+                    // Exemple : Récupérer l'ID de la ligne sélectionnée
+                    /*
+                    int id = Convert.ToInt32(dgData.CurrentRow.Cells["Id"].Value);
+                    var objet = db.votreTable.Find(id);
+                    
+                    if (objet != null)
+                    {
+                        objet.Nom = txtNom.Text;
+                        objet.Prenom = txtPrenom.Text;
+                        objet.Email = txtEmail.Text;
+                        
+                        db.SaveChanges();
+                        
+                        MessageBox.Show(
+                            "Enregistrement modifié avec succès !",
+                            "Succès",
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information
+                        );
+                        
+                        ReinitialiserFormulaire();
+                    }
+                    */
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    $"Erreur lors de la modification : {ex.Message}",
+                    "Erreur",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error
+                );
+            }
+        }
+
+        /// <summary>
+        /// Bouton Supprimer - Supprime l'enregistrement sélectionné
+        /// </summary>
+        private void btnSupprimer_Click(object sender, EventArgs e)
+        {
+            // Vérifier qu'une ligne est sélectionnée
+            /*
+            if (dgData.CurrentRow == null)
+            {
+                MessageBox.Show(
+                    "Veuillez sélectionner un enregistrement à supprimer.",
+                    "Information",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information
+                );
+                return;
+            }
+            */
+
+            // Demander confirmation
+            DialogResult resultat = MessageBox.Show(
+                "Êtes-vous sûr de vouloir supprimer cet enregistrement ?",
+                "Confirmation",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question
+            );
+
+            if (resultat == DialogResult.Yes)
+            {
+                try
+                {
+                    using (BdSenAgricultureContext db = new BdSenAgricultureContext())
+                    {
+                        // Exemple : Supprimer l'enregistrement
+                        /*
+                        int id = Convert.ToInt32(dgData.CurrentRow.Cells["Id"].Value);
+                        var objet = db.votreTable.Find(id);
+                        
+                        if (objet != null)
+                        {
+                            db.votreTable.Remove(objet);
+                            db.SaveChanges();
+                            
+                            MessageBox.Show(
+                                "Enregistrement supprimé avec succès !",
+                                "Succès",
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Information
+                            );
+                            
+                            ReinitialiserFormulaire();
+                        }
+                        */
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(
+                        $"Erreur lors de la suppression : {ex.Message}",
+                        "Erreur",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error
+                    );
+                }
+            }
+        }
+
+        /// <summary>
+        /// Bouton Sélectionner - Charge les données de la ligne sélectionnée
+        /// </summary>
+        private void btnSelectionner_Click(object sender, EventArgs e)
+        {
+            // Vérifier qu'une ligne est sélectionnée
+            /*
+            if (dgData.CurrentRow == null)
+            {
+                MessageBox.Show(
+                    "Veuillez sélectionner un enregistrement.",
+                    "Information",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information
+                );
+                return;
+            }
+            
+            // Charger les données dans les champs
+            txtNom.Text = dgData.CurrentRow.Cells["Nom"].Value.ToString();
+            txtPrenom.Text = dgData.CurrentRow.Cells["Prenom"].Value.ToString();
+            txtEmail.Text = dgData.CurrentRow.Cells["Email"].Value.ToString();
+            */
+        }
+
+        // ===========================
+        // SECTION 7 : ÉVÉNEMENTS DATAGRIDVIEW
+        // ===========================
+        
+        /// <summary>
+        /// Double-clic sur une ligne du DataGridView
+        /// </summary>
+        private void dgData_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
+        {
+            // Charger automatiquement les données au double-clic
+            btnSelectionner_Click(sender, e);
+        }
+
+        // ===========================
+        // SECTION 8 : MÉTHODES UTILITAIRES
+        // ===========================
+        
+        /// <summary>
+        /// Affiche un message de succès
+        /// </summary>
+        private void AfficherSucces(string message)
+        {
+            MessageBox.Show(
+                message,
+                "Succès",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information
+            );
+        }
+
+        /// <summary>
+        /// Affiche un message d'erreur
+        /// </summary>
+        private void AfficherErreur(string message)
+        {
+            MessageBox.Show(
+                message,
+                "Erreur",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Error
+            );
+        }
+
+        /// <summary>
+        /// Affiche un message d'avertissement
+        /// </summary>
+        private void AfficherAvertissement(string message)
+        {
+            MessageBox.Show(
+                message,
+                "Avertissement",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Warning
+            );
+        }
+
+        /// <summary>
+        /// Demande une confirmation
+        /// </summary>
+        private bool DemanderConfirmation(string message)
+        {
+            DialogResult resultat = MessageBox.Show(
+                message,
+                "Confirmation",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question
+            );
+            
+            return resultat == DialogResult.Yes;
+        }
+    }
+}

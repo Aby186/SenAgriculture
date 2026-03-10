@@ -1,0 +1,273 @@
+﻿using AppSenAgriculture.Helper;
+using AppSenAgriculture.Models;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace AppSenAgriculture.Views.Parametre
+{
+    public partial class frmProduit : Form
+    {
+        public frmProduit()
+        {
+            InitializeComponent();
+        }
+
+        FillList fillList = new FillList();
+
+        private void ResetForm()
+        {
+            cbbUniteMesure.DataSource = fillList.fillUniteMesure();
+            cbbUniteMesure.DisplayMember = "Text";
+            cbbUniteMesure.ValueMember = "Value";
+
+            cbbCategorie.DataSource = fillList.fillCategorie();
+            cbbCategorie.DisplayMember = "Text";
+            cbbCategorie.ValueMember = "Value";
+
+            using (BdSenAgricultureContext db = new BdSenAgricultureContext())
+            {
+                dgProduit.DataSource = db.produits.Select(u => new
+                {
+                    u.IdProduit,
+                    u.LibelleProduit,
+                    u.DescriptionProduit,
+                    u.PrixUnitaireMin,
+                    u.PrixUnitaireMax,
+                    Categorie = u.Categorie.DescriptionCategorie,
+                    UniteMesure = u.UniteMesure.LibelleUnite
+                }).ToList();
+            }
+
+            txtDescription.Text = string.Empty;
+            txtPrixUMax.Text = string.Empty;
+            txtPrixUMin.Text = string.Empty;
+            txtLibelle.Text = string.Empty;
+
+            txtLibelle.Focus();
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void frmProduit_Load(object sender, EventArgs e)
+        {
+            ResetForm();
+        }
+
+        private void btnAjouter_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if (string.IsNullOrWhiteSpace(txtLibelle.Text))
+                {
+                    MessageBox.Show("Libellé obligatoire");
+                    return;
+                }
+
+                if (cbbUniteMesure.SelectedValue == null || cbbCategorie.SelectedValue == null)
+                {
+                    MessageBox.Show("Veuillez sélectionner une catégorie et une unité de mesure");
+                    return;
+                }
+
+                using (BdSenAgricultureContext db = new BdSenAgricultureContext())
+                {
+                    Produit p = new Produit();
+                    p.IdUniteMesure = int.Parse(cbbUniteMesure.SelectedValue.ToString());
+                    p.CategorieId = int.Parse(cbbCategorie.SelectedValue.ToString());
+                    p.LibelleProduit = txtLibelle.Text;
+                    p.DescriptionProduit = txtDescription.Text;
+                    p.PrixUnitaireMin = double.Parse(txtPrixUMin.Text);
+                    p.PrixUnitaireMax = double.Parse(txtPrixUMax.Text);
+
+                    db.produits.Add(p);
+                    db.SaveChanges();
+                }
+
+                ResetForm();
+                MessageBox.Show("Ajout réussi");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Erreur : " + ex.Message);
+            }
+        }
+
+        private void groupBox1_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnSelectionner_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if (dgProduit.CurrentRow == null)
+                {
+                    MessageBox.Show("Sélectionnez une ligne");
+                    return;
+                }
+
+                int id = int.Parse(dgProduit.CurrentRow.Cells["IdProduit"].Value.ToString());
+
+                using (BdSenAgricultureContext db = new BdSenAgricultureContext())
+                {
+                    var p = db.produits.Find(id);
+
+                    if (p != null)
+                    {
+                        txtDescription.Text = p.DescriptionProduit;
+                        txtLibelle.Text = p.LibelleProduit;
+                        txtPrixUMax.Text = p.PrixUnitaireMax.ToString();
+                        txtPrixUMin.Text = p.PrixUnitaireMin.ToString();
+                        cbbCategorie.SelectedValue = p.CategorieId;
+                        cbbUniteMesure.SelectedValue = p.IdUniteMesure;
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Erreur : " + ex.Message);
+            }
+        }
+
+        private void btnSupprimer_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if (dgProduit.CurrentRow == null)
+                {
+                    MessageBox.Show("Sélectionnez une ligne");
+                    return;
+                }
+
+                DialogResult rep = MessageBox.Show(
+                    "Voulez-vous supprimer ce produit ?",
+                    "Confirmation",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Question);
+
+                if (rep == DialogResult.No) return;
+
+                int id = int.Parse(dgProduit.CurrentRow.Cells["IdProduit"].Value.ToString());
+
+                using (BdSenAgricultureContext db = new BdSenAgricultureContext())
+                {
+                    var p = db.produits.Find(id);
+                    if (p != null)
+                    {
+                        db.produits.Remove(p);
+                        db.SaveChanges();
+                    }
+                }
+
+                ResetForm();
+                MessageBox.Show("Suppression réussie");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Erreur : " + ex.Message);
+            }
+        }
+
+        private void btnModifier_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if (dgProduit.CurrentRow == null)
+                {
+                    MessageBox.Show("Sélectionnez une ligne");
+                    return;
+                }
+
+                if (string.IsNullOrWhiteSpace(txtLibelle.Text))
+                {
+                    MessageBox.Show("Libellé obligatoire");
+                    return;
+                }
+
+                int id = int.Parse(dgProduit.CurrentRow.Cells["IdProduit"].Value.ToString());
+
+                using (BdSenAgricultureContext db = new BdSenAgricultureContext())
+                {
+                    var p = db.produits.Find(id);
+
+                    if (p != null)
+                    {
+                        p.IdUniteMesure = int.Parse(cbbUniteMesure.SelectedValue.ToString());
+                        p.CategorieId = int.Parse(cbbCategorie.SelectedValue.ToString());
+                        p.LibelleProduit = txtLibelle.Text;
+                        p.DescriptionProduit = txtDescription.Text;
+                        p.PrixUnitaireMin = double.Parse(txtPrixUMin.Text);
+                        p.PrixUnitaireMax = double.Parse(txtPrixUMax.Text);
+
+                        db.SaveChanges();
+                    }
+                }
+
+                ResetForm();
+                MessageBox.Show("Modification réussie");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Erreur : " + ex.Message);
+            }
+        }
+
+        private void btnRechercher_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                using (BdSenAgricultureContext db = new BdSenAgricultureContext())
+                {
+                    var liste = db.produits.AsQueryable();
+
+                    if (!string.IsNullOrEmpty(txtRLibelle.Text))
+                    {
+                        liste = liste.Where(a => a.LibelleProduit.ToUpper().Contains(txtRLibelle.Text.ToUpper()));
+                    }
+
+                    if (!string.IsNullOrEmpty(txtRDescription.Text))
+                    {
+                        liste = liste.Where(a => a.DescriptionProduit.ToUpper().Contains(txtRDescription.Text.ToUpper()));
+                    }
+
+                    if (!string.IsNullOrEmpty(txtRPrixUMin.Text))
+                    {
+                        double price = double.Parse(txtRPrixUMin.Text);
+                        liste = liste.Where(a => a.PrixUnitaireMin >= price);
+                    }
+
+                    dgProduit.DataSource = liste.Select(u => new
+                    {
+                        u.IdProduit,
+                        u.LibelleProduit,
+                        u.DescriptionProduit,
+                        u.PrixUnitaireMin,
+                        u.PrixUnitaireMax,
+                        Categorie = u.Categorie.DescriptionCategorie,
+                        UniteMesure = u.UniteMesure.LibelleUnite
+                    }).ToList();
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Erreur : " + ex.Message);
+            }
+        }
+    }
+}

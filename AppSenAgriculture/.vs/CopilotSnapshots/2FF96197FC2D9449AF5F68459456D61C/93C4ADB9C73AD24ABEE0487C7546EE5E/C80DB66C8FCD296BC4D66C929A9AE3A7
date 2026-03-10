@@ -1,0 +1,161 @@
+﻿using AppSenAgriculture.Models;
+using System;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace AppSenAgriculture.Views.Parametre
+{
+    public partial class frmCategorie : Form
+    {
+        public frmCategorie()
+        {
+            InitializeComponent();
+        }
+
+        BdSenAgricultureContext db = new BdSenAgricultureContext();
+
+        // ✅ vider + recharger tableau
+        private void Effacer()
+        {
+            txtCode.Clear();
+            txtLibelle.Clear();
+
+            dgCategorie.AutoGenerateColumns = true;
+            dgCategorie.DataSource = db.categories.ToList();
+
+            txtLibelle.Focus();
+        }
+
+        // ✅ chargement
+        private void frmCategorie_Load(object sender, EventArgs e)
+        {
+            Effacer();
+        }
+
+        // ✅ AJOUTER
+        private void btnAjouter_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if (string.IsNullOrWhiteSpace(txtLibelle.Text))
+                {
+                    MessageBox.Show("Libellé obligatoire");
+                    return;
+                }
+
+                Categorie c = new Categorie()
+                {
+                    LibelleCategorie = txtLibelle.Text,
+                    DescriptionCategorie = txtCode.Text
+                };
+
+                db.categories.Add(c);
+                db.SaveChanges();
+
+                Effacer();
+
+                MessageBox.Show("Ajout réussi");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
+
+        // ✅ SELECTIONNER
+        private void btnSelectionner_Click(object sender, EventArgs e)
+        {
+            if (dgCategorie.CurrentRow == null) return;
+
+            txtLibelle.Text = dgCategorie.CurrentRow.Cells["LibelleCategorie"].Value?.ToString();
+            txtCode.Text = dgCategorie.CurrentRow.Cells["DescriptionCategorie"].Value?.ToString();
+        }
+
+        // ✅ MODIFIER
+        private void btnModifier_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if (dgCategorie.CurrentRow == null)
+                {
+                    MessageBox.Show("Sélectionnez une ligne");
+                    return;
+                }
+
+                int id = Convert.ToInt32(
+                    dgCategorie.CurrentRow.Cells["IdCategorie"].Value);
+
+                Categorie c = db.categories.Find(id);
+
+                if (c != null)
+                {
+                    c.LibelleCategorie = txtLibelle.Text;
+                    c.DescriptionCategorie = txtCode.Text;
+
+                    db.SaveChanges();
+                    Effacer();
+
+                    MessageBox.Show("Modification réussie");
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
+
+        // ✅ SUPPRIMER
+        private void btnSupprimer_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if (dgCategorie.CurrentRow == null)
+                {
+                    MessageBox.Show("Sélectionnez une ligne");
+                    return;
+                }
+
+                DialogResult rep = MessageBox.Show(
+                    "Voulez-vous supprimer cette catégorie ?",
+                    "Confirmation",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Question);
+
+                if (rep == DialogResult.No) return;
+
+                int id = Convert.ToInt32(
+                    dgCategorie.CurrentRow.Cells["IdCategorie"].Value);
+
+                Categorie c = db.categories.Find(id);
+
+                if (c != null)
+                {
+                    db.categories.Remove(c);
+                    db.SaveChanges();
+                    Effacer();
+
+                    MessageBox.Show("Suppression réussie");
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
+
+        // ✅ DOUBLE CLIC LIGNE
+        private void dgCategorie_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (dgCategorie.CurrentRow == null) return;
+
+            txtLibelle.Text = dgCategorie.CurrentRow.Cells["LibelleCategorie"].Value?.ToString();
+            txtCode.Text = dgCategorie.CurrentRow.Cells["DescriptionCategorie"].Value?.ToString();
+        }
+
+        // ✅ IMPORTANT : corrige l’erreur CS1061
+        private void txtCode_TextChanged(object sender, EventArgs e)
+        {
+            // laisser vide ou supprimer l'événement dans le designer
+        }
+    }
+}

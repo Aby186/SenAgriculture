@@ -1,0 +1,123 @@
+﻿using AppSenAgriculture.Helper;
+using AppSenAgriculture.Models;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Security.Cryptography;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace AppSenAgriculture.Views.Account
+{
+    public partial class frmClient : Form
+    {
+        public frmClient()
+        {
+            InitializeComponent();
+        }
+
+        BdSenAgricultureContext db = new BdSenAgricultureContext();
+
+        private void ResetForm()
+        {
+            txtAdresse.Text = string.Empty;
+            txtEmail.Text = string.Empty;
+            txtIdentifiant.Text = string.Empty;
+            txtNomComplet.Text = string.Empty;
+            txtProfession.Text = string.Empty;
+            txtTelephone.Text = string.Empty;
+            dgClient.DataSource = db.clients.Select(a=> new
+            {
+                a.ID,
+                a.NomCompletUtilisateur,
+                a.IdentifiantUtilisateur,
+                a.ProfessionClient,
+                a.TelUtilisateur,
+                a.EmailUtilisateur
+            }).ToList();
+            txtNomComplet.Focus();
+        }
+
+        private void btnAjouter_Click(object sender, EventArgs e)
+        {
+            Client ut = new Client();
+
+            using (MD5 md5Hash = MD5.Create())
+            {
+                ut.MotDePasseUtilisateur = Crypto.GetMd5Hash(md5Hash, "Passer123");
+            }
+
+            ut.AdresseUtilisateur = txtAdresse.Text;
+            ut.EmailUtilisateur = txtEmail.Text;
+            ut.TelUtilisateur = txtTelephone.Text;
+            ut.IdentifiantUtilisateur = txtIdentifiant.Text;
+            ut.NomCompletUtilisateur = txtNomComplet.Text;
+            ut.ProfessionClient = txtProfession.Text;
+
+            db.clients.Add(ut);
+            db.SaveChanges();
+            ResetForm();
+        }
+
+        private void btnModifier_Click(object sender, EventArgs e)
+        {
+            if (dgClient.CurrentRow != null)
+            {
+                int id = Convert.ToInt32(dgClient.CurrentRow.Cells["ID"].Value);
+                Client ut = db.clients.Find(id);
+
+                if (ut != null)
+                {
+                    ut.AdresseUtilisateur = txtAdresse.Text;
+                    ut.EmailUtilisateur = txtEmail.Text;
+                    ut.TelUtilisateur = txtTelephone.Text;
+                    ut.IdentifiantUtilisateur = txtIdentifiant.Text;
+                    ut.NomCompletUtilisateur = txtNomComplet.Text;
+                    ut.ProfessionClient = txtProfession.Text;
+
+                    db.SaveChanges();
+                    ResetForm();
+                    MessageBox.Show("Client modifié avec succès!", "Modification", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+            }
+            else
+            {
+                MessageBox.Show("Veuillez sélectionner un client à modifier.", "Attention", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+        }
+
+        private void btnSupprimer_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void frmClient_Load(object sender, EventArgs e)
+        {
+            ResetForm();
+        }
+
+        private void dgClient_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex >= 0)
+            {
+                DataGridViewRow row = dgClient.Rows[e.RowIndex];
+                txtNomComplet.Text = row.Cells["NomCompletUtilisateur"].Value?.ToString();
+                txtIdentifiant.Text = row.Cells["IdentifiantUtilisateur"].Value?.ToString();
+                txtProfession.Text = row.Cells["ProfessionClient"].Value?.ToString();
+                txtTelephone.Text = row.Cells["TelUtilisateur"].Value?.ToString();
+                txtEmail.Text = row.Cells["EmailUtilisateur"].Value?.ToString();
+
+                int id = Convert.ToInt32(row.Cells["ID"].Value);
+                Client client = db.clients.Find(id);
+                if (client != null)
+                {
+                    txtAdresse.Text = client.AdresseUtilisateur;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,1249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|c:\\users\\lenovo\\documents\\exercicec#\\appsenagriculture\\appsenagriculture\\models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\facilitateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\facilitateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\account\\frmchangepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\account\\frmchangepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\account\\frmchangepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\account\\frmchangepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\account\\frmchangepassword.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\account\\frmchangepassword.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|AppSenAgriculture||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\app.config.example||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:app.config.example||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\parametre\\frmproduit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\parametre\\frmproduit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\parametre\\frmproduit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\parametre\\frmproduit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\account\\frmclient.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\account\\frmclient.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\frmsplash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\frmsplash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\account\\frmclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\account\\frmclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\account\\frmclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\account\\frmclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\account\\frmprintclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\account\\frmprintclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\frmsplash.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\frmsplash.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\helper\\moderncontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:helper\\moderncontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\helper\\moderncontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:helper\\moderncontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\helper\\thememanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:helper\\thememanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\properties\\datasources\\appsenagriculture.models.reportlisteclient.datasource||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:properties\\datasources\\appsenagriculture.models.reportlisteclient.datasource||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\frmmdi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:frmmdi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\report\\rptliste.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:report\\rptliste.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\account\\frmprintclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\account\\frmprintclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\account\\frmclient.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\account\\frmclient.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\parametre\\frmcategorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\parametre\\frmcategorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\frmmdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:frmmdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\frmmdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:frmmdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\helper\\filllist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:helper\\filllist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\helper\\crypto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:helper\\crypto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\helper\\gmailer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:helper\\gmailer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\helper\\utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:helper\\utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\bdsenagriculturecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\bdsenagriculturecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\td_erreur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\td_erreur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\champ.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\champ.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\parametre\\frmproduit.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\parametre\\frmproduit.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\parametre\\frmlieu.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\parametre\\frmlieu.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\parametre\\frmlieu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\parametre\\frmlieu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\parametre\\frmcategorie.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\parametre\\frmcategorie.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\parametre\\frmlieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\parametre\\frmlieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\moyenpaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\moyenpaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\commune.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\commune.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\listitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\listitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\parametre\\frmlieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\parametre\\frmlieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\unitemesure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\unitemesure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\region.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\region.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\produit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\produit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\departement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\departement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\models\\cultivateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:models\\cultivateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\frmmdi.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:frmmdi.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\AppData\\Local\\Temp\\.vsdbgsrc\\ccdb4112ace3a63c84f966086ca5d1aafb610f63a4e7be09bb4c3c7901271b38\\InternalContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\frmsplash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\frmsplash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\parametre\\frmproduit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\parametre\\frmproduit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\parametre\\frmcategorie.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\parametre\\frmcategorie.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\DESIGN_STATUS.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DESIGN_STATUS.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\GUIDE_PRESENTATION.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GUIDE_PRESENTATION.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\AMELIORATIONS_LAYOUT_PRODUIT.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AMELIORATIONS_LAYOUT_PRODUIT.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\FORMULAIRE_PRODUIT_PARFAIT.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FORMULAIRE_PRODUIT_PARFAIT.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\DESIGN_FINAL_COMPLET.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DESIGN_FINAL_COMPLET.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\PROJET_TERMINE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PROJET_TERMINE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\DEMARRAGE_RAPIDE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DEMARRAGE_RAPIDE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\TEMPLATE_FORMULAIRE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TEMPLATE_FORMULAIRE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\AMELIORATIONS.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AMELIORATIONS.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\DESIGN_GUIDE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DESIGN_GUIDE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\helper\\passwordvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:helper\\passwordvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\app.config.example||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:app.config.example||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\views\\account\\frmchangepassword.resx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{88A64C9B-6BE7-47DA-A774-C999186CADD7}|AppSenAgriculture.csproj|solutionrelative:views\\account\\frmchangepassword.resx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Resources.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Properties\\Resources.Designer.cs",
+              "RelativeDocumentMoniker": "Properties\\Resources.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Properties\\Resources.Designer.cs",
+              "RelativeToolTip": "Properties\\Resources.Designer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T21:02:24.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "Properties\\Settings.settings",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Properties\\Settings.settings",
+              "RelativeToolTip": "Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2026-03-10T21:02:23.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Facilitateur.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Facilitateur.cs",
+              "RelativeDocumentMoniker": "Models\\Facilitateur.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Facilitateur.cs",
+              "RelativeToolTip": "Models\\Facilitateur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:42:58.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Categorie.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Categorie.cs",
+              "RelativeDocumentMoniker": "Models\\Categorie.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Categorie.cs",
+              "RelativeToolTip": "Models\\Categorie.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T01:43:18.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Settings.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Properties\\Settings.Designer.cs",
+              "RelativeDocumentMoniker": "Properties\\Settings.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Properties\\Settings.Designer.cs",
+              "RelativeToolTip": "Properties\\Settings.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T21:02:48.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmChangePassword.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmChangePassword.cs",
+              "RelativeDocumentMoniker": "Views\\Account\\frmChangePassword.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmChangePassword.cs [Design]",
+              "RelativeToolTip": "Views\\Account\\frmChangePassword.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T21:01:33.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppSenAgriculture",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\AppSenAgriculture.csproj",
+              "RelativeDocumentMoniker": "AppSenAgriculture.csproj",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\AppSenAgriculture.csproj",
+              "RelativeToolTip": "AppSenAgriculture.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-18T15:05:41.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmChangePassword.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmChangePassword.cs",
+              "RelativeDocumentMoniker": "Views\\Account\\frmChangePassword.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmChangePassword.cs",
+              "RelativeToolTip": "Views\\Account\\frmChangePassword.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T20:21:28.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.config.example",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\App.config.example",
+              "RelativeDocumentMoniker": "App.config.example",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\App.config.example",
+              "RelativeToolTip": "App.config.example",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-10T21:00:30.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmChangePassword.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmChangePassword.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\Account\\frmChangePassword.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmChangePassword.Designer.cs",
+              "RelativeToolTip": "Views\\Account\\frmChangePassword.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T20:22:11.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "frmChangePassword.resx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmChangePassword.resx",
+              "RelativeDocumentMoniker": "Views\\Account\\frmChangePassword.resx",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmChangePassword.resx",
+              "RelativeToolTip": "Views\\Account\\frmChangePassword.resx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-10T20:22:23.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "PasswordValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\PasswordValidator.cs",
+              "RelativeDocumentMoniker": "Helper\\PasswordValidator.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\PasswordValidator.cs",
+              "RelativeToolTip": "Helper\\PasswordValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T21:59:45.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmProduit.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmProduit.cs",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmProduit.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmProduit.cs",
+              "RelativeToolTip": "Views\\Parametre\\frmProduit.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAgwA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:47:21.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmProduit.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmProduit.cs",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmProduit.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmProduit.cs [Design]",
+              "RelativeToolTip": "Views\\Parametre\\frmProduit.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:27:14.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAArwCcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:04:57.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "App.config.example",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\App.config.example",
+              "RelativeDocumentMoniker": "App.config.example",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\App.config.example",
+              "RelativeToolTip": "App.config.example",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-09T22:02:27.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "DESIGN_STATUS.md",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\DESIGN_STATUS.md",
+              "RelativeDocumentMoniker": "DESIGN_STATUS.md",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\DESIGN_STATUS.md",
+              "RelativeToolTip": "DESIGN_STATUS.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-09T16:50:07.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "frmCategorie.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmCategorie.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmCategorie.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmCategorie.Designer.cs",
+              "RelativeToolTip": "Views\\Parametre\\frmCategorie.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T16:48:42.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmClient.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmClient.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\Account\\frmClient.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmClient.Designer.cs",
+              "RelativeToolTip": "Views\\Account\\frmClient.Designer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T03:03:36.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T16:53:46.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "frmProduit.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmProduit.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmProduit.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmProduit.Designer.cs",
+              "RelativeToolTip": "Views\\Parametre\\frmProduit.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T16:36:25.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmSplash.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\frmSplash.cs",
+              "RelativeDocumentMoniker": "Views\\frmSplash.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\frmSplash.cs [Design]",
+              "RelativeToolTip": "Views\\frmSplash.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T16:27:22.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmClient.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmClient.cs",
+              "RelativeDocumentMoniker": "Views\\Account\\frmClient.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmClient.cs",
+              "RelativeToolTip": "Views\\Account\\frmClient.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAIBJwA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T01:30:02.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmClient.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmClient.cs",
+              "RelativeDocumentMoniker": "Views\\Account\\frmClient.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmClient.cs [Design]",
+              "RelativeToolTip": "Views\\Account\\frmClient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:54:41.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmPrintClient.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmPrintClient.cs",
+              "RelativeDocumentMoniker": "Views\\Account\\frmPrintClient.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmPrintClient.cs [Design]",
+              "RelativeToolTip": "Views\\Account\\frmPrintClient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:19:57.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmSplash.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\frmSplash.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\frmSplash.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\frmSplash.Designer.cs",
+              "RelativeToolTip": "Views\\frmSplash.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:53:29.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ModernControls.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\ModernControls.cs",
+              "RelativeDocumentMoniker": "Helper\\ModernControls.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\ModernControls.cs",
+              "RelativeToolTip": "Helper\\ModernControls.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:53:46.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ModernControls.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\ModernControls.cs",
+              "RelativeDocumentMoniker": "Helper\\ModernControls.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\ModernControls.cs [Design]",
+              "RelativeToolTip": "Helper\\ModernControls.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T16:25:29.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ThemeManager.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\ThemeManager.cs",
+              "RelativeDocumentMoniker": "Helper\\ThemeManager.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\ThemeManager.cs",
+              "RelativeToolTip": "Helper\\ThemeManager.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAA0wIABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:51:31.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppSenAgriculture.Models.ReportListeClient.datasource",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Properties\\DataSources\\AppSenAgriculture.Models.ReportListeClient.datasource",
+              "RelativeDocumentMoniker": "Properties\\DataSources\\AppSenAgriculture.Models.ReportListeClient.datasource",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Properties\\DataSources\\AppSenAgriculture.Models.ReportListeClient.datasource",
+              "RelativeToolTip": "Properties\\DataSources\\AppSenAgriculture.Models.ReportListeClient.datasource",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-03-09T16:25:21.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "GUIDE_PRESENTATION.md",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\GUIDE_PRESENTATION.md",
+              "RelativeDocumentMoniker": "GUIDE_PRESENTATION.md",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\GUIDE_PRESENTATION.md",
+              "RelativeToolTip": "GUIDE_PRESENTATION.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-09T15:56:58.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-09T15:57:49.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frmMDI.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\frmMDI.Designer.cs",
+              "RelativeDocumentMoniker": "frmMDI.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\frmMDI.Designer.cs",
+              "RelativeToolTip": "frmMDI.Designer.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAABBwAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T00:33:36.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "AMELIORATIONS_LAYOUT_PRODUIT.md",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\AMELIORATIONS_LAYOUT_PRODUIT.md",
+              "RelativeDocumentMoniker": "AMELIORATIONS_LAYOUT_PRODUIT.md",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\AMELIORATIONS_LAYOUT_PRODUIT.md",
+              "RelativeToolTip": "AMELIORATIONS_LAYOUT_PRODUIT.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-09T16:04:00.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "FORMULAIRE_PRODUIT_PARFAIT.md",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\FORMULAIRE_PRODUIT_PARFAIT.md",
+              "RelativeDocumentMoniker": "FORMULAIRE_PRODUIT_PARFAIT.md",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\FORMULAIRE_PRODUIT_PARFAIT.md",
+              "RelativeToolTip": "FORMULAIRE_PRODUIT_PARFAIT.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-09T16:24:10.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "DESIGN_FINAL_COMPLET.md",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\DESIGN_FINAL_COMPLET.md",
+              "RelativeDocumentMoniker": "DESIGN_FINAL_COMPLET.md",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\DESIGN_FINAL_COMPLET.md",
+              "RelativeToolTip": "DESIGN_FINAL_COMPLET.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-09T16:15:44.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "PROJET_TERMINE.md",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\PROJET_TERMINE.md",
+              "RelativeDocumentMoniker": "PROJET_TERMINE.md",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\PROJET_TERMINE.md",
+              "RelativeToolTip": "PROJET_TERMINE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-09T16:00:18.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "DEMARRAGE_RAPIDE.md",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\DEMARRAGE_RAPIDE.md",
+              "RelativeDocumentMoniker": "DEMARRAGE_RAPIDE.md",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\DEMARRAGE_RAPIDE.md",
+              "RelativeToolTip": "DEMARRAGE_RAPIDE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-09T16:00:51.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "TEMPLATE_FORMULAIRE.md",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\TEMPLATE_FORMULAIRE.md",
+              "RelativeDocumentMoniker": "TEMPLATE_FORMULAIRE.md",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\TEMPLATE_FORMULAIRE.md",
+              "RelativeToolTip": "TEMPLATE_FORMULAIRE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-09T15:59:26.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "rptListe.rdlc [Conception]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Report\\rptListe.rdlc",
+              "RelativeDocumentMoniker": "Report\\rptListe.rdlc",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Report\\rptListe.rdlc [Conception]",
+              "RelativeToolTip": "Report\\rptListe.rdlc [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-03-09T03:32:55.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "frmSplash.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\frmSplash.cs",
+              "RelativeDocumentMoniker": "Views\\frmSplash.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\frmSplash.cs",
+              "RelativeToolTip": "Views\\frmSplash.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAABBwJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:53:29.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "AMELIORATIONS.md",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\AMELIORATIONS.md",
+              "RelativeDocumentMoniker": "AMELIORATIONS.md",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\AMELIORATIONS.md",
+              "RelativeToolTip": "AMELIORATIONS.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-09T15:56:07.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "DESIGN_GUIDE.md",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\DESIGN_GUIDE.md",
+              "RelativeDocumentMoniker": "DESIGN_GUIDE.md",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\DESIGN_GUIDE.md",
+              "RelativeToolTip": "DESIGN_GUIDE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-09T15:54:17.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frmPrintClient.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmPrintClient.cs",
+              "RelativeDocumentMoniker": "Views\\Account\\frmPrintClient.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmPrintClient.cs",
+              "RelativeToolTip": "Views\\Account\\frmPrintClient.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvwAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T03:43:20.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "frmClient.resx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmClient.resx",
+              "RelativeDocumentMoniker": "Views\\Account\\frmClient.resx",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Account\\frmClient.resx",
+              "RelativeToolTip": "Views\\Account\\frmClient.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-09T03:43:36.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Admin.cs",
+              "RelativeToolTip": "Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T01:39:24.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T00:33:52.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "Models\\Client.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Client.cs",
+              "RelativeToolTip": "Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:05:00.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Utilisateur.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Utilisateur.cs",
+              "RelativeDocumentMoniker": "Models\\Utilisateur.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Utilisateur.cs",
+              "RelativeToolTip": "Models\\Utilisateur.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:43:52.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAABBwGoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:34:58.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "frmCategorie.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmCategorie.cs",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmCategorie.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmCategorie.cs",
+              "RelativeToolTip": "Views\\Parametre\\frmCategorie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwDoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T00:34:46.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "frmMDI.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\frmMDI.cs",
+              "RelativeDocumentMoniker": "frmMDI.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\frmMDI.cs",
+              "RelativeToolTip": "frmMDI.cs",
+              "ViewState": "AgIAAF8BAAAAAAAAAIBQwD0BAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T00:33:55.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "frmMDI.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\frmMDI.cs",
+              "RelativeDocumentMoniker": "frmMDI.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\frmMDI.cs [Design]",
+              "RelativeToolTip": "frmMDI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T00:34:07.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FillList.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\FillList.cs",
+              "RelativeDocumentMoniker": "Helper\\FillList.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\FillList.cs",
+              "RelativeToolTip": "Helper\\FillList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T08:39:53.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Crypto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\Crypto.cs",
+              "RelativeDocumentMoniker": "Helper\\Crypto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\Crypto.cs",
+              "RelativeToolTip": "Helper\\Crypto.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:34:28.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "Migrations\\Configuration.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAA8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T01:15:17.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Utils.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\Utils.cs",
+              "RelativeDocumentMoniker": "Helper\\Utils.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\Utils.cs",
+              "RelativeToolTip": "Helper\\Utils.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABoAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:15:01.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAA8AAAAAAAAAAABBwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-10T00:44:42.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GMailer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\GMailer.cs",
+              "RelativeDocumentMoniker": "Helper\\GMailer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Helper\\GMailer.cs",
+              "RelativeToolTip": "Helper\\GMailer.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAIBJwEoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T02:35:08.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BdSenAgricultureContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\BdSenAgricultureContext.cs",
+              "RelativeDocumentMoniker": "Models\\BdSenAgricultureContext.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\BdSenAgricultureContext.cs",
+              "RelativeToolTip": "Models\\BdSenAgricultureContext.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowB0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T01:46:56.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Td_Erreur.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Td_Erreur.cs",
+              "RelativeDocumentMoniker": "Models\\Td_Erreur.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Td_Erreur.cs",
+              "RelativeToolTip": "Models\\Td_Erreur.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T02:13:32.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Champ.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Champ.cs",
+              "RelativeDocumentMoniker": "Models\\Champ.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Champ.cs",
+              "RelativeToolTip": "Models\\Champ.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T13:03:53.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "frmProduit.resx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmProduit.resx",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmProduit.resx",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmProduit.resx",
+              "RelativeToolTip": "Views\\Parametre\\frmProduit.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-24T00:43:33.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "frmCategorie.resx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmCategorie.resx",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmCategorie.resx",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmCategorie.resx",
+              "RelativeToolTip": "Views\\Parametre\\frmCategorie.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-23T21:56:06.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "frmLieu.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmLieu.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmLieu.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmLieu.Designer.cs",
+              "RelativeToolTip": "Views\\Parametre\\frmLieu.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:56:13.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "frmLieu.resx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmLieu.resx",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmLieu.resx",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmLieu.resx",
+              "RelativeToolTip": "Views\\Parametre\\frmLieu.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-23T21:56:15.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Commune.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Commune.cs",
+              "RelativeDocumentMoniker": "Models\\Commune.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Commune.cs",
+              "RelativeToolTip": "Models\\Commune.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T12:49:42.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "frmLieu.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmLieu.cs",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmLieu.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmLieu.cs",
+              "RelativeToolTip": "Views\\Parametre\\frmLieu.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAIBJwA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:44:31.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "MoyenPaiement.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\MoyenPaiement.cs",
+              "RelativeDocumentMoniker": "Models\\MoyenPaiement.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\MoyenPaiement.cs",
+              "RelativeToolTip": "Models\\MoyenPaiement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T13:04:43.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ListItem.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\ListItem.cs",
+              "RelativeDocumentMoniker": "Models\\ListItem.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\ListItem.cs",
+              "RelativeToolTip": "Models\\ListItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:43:02.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "frmLieu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmLieu.cs",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmLieu.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Views\\Parametre\\frmLieu.cs [Design]",
+              "RelativeToolTip": "Views\\Parametre\\frmLieu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T13:23:29.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "UniteMesure.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\UniteMesure.cs",
+              "RelativeDocumentMoniker": "Models\\UniteMesure.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\UniteMesure.cs",
+              "RelativeToolTip": "Models\\UniteMesure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:43:49.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Produit.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Produit.cs",
+              "RelativeDocumentMoniker": "Models\\Produit.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Produit.cs",
+              "RelativeToolTip": "Models\\Produit.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBUAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T12:32:55.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Region.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Region.cs",
+              "RelativeDocumentMoniker": "Models\\Region.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Region.cs",
+              "RelativeToolTip": "Models\\Region.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T12:30:59.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Departement.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Departement.cs",
+              "RelativeDocumentMoniker": "Models\\Departement.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Departement.cs",
+              "RelativeToolTip": "Models\\Departement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T12:43:44.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Cultivateur.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Cultivateur.cs",
+              "RelativeDocumentMoniker": "Models\\Cultivateur.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\Models\\Cultivateur.cs",
+              "RelativeToolTip": "Models\\Cultivateur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T13:19:05.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "frmMDI.resx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\frmMDI.resx",
+              "RelativeDocumentMoniker": "frmMDI.resx",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\exerciceC#\\AppSenAgriculture\\AppSenAgriculture\\frmMDI.resx",
+              "RelativeToolTip": "frmMDI.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-10T01:36:59.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "InternalContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\.vsdbgsrc\\ccdb4112ace3a63c84f966086ca5d1aafb610f63a4e7be09bb4c3c7901271b38\\InternalContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\ccdb4112ace3a63c84f966086ca5d1aafb610f63a4e7be09bb4c3c7901271b38\\InternalContext.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\.vsdbgsrc\\ccdb4112ace3a63c84f966086ca5d1aafb610f63a4e7be09bb4c3c7901271b38\\InternalContext.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\ccdb4112ace3a63c84f966086ca5d1aafb610f63a4e7be09bb4c3c7901271b38\\InternalContext.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T01:58:31.08Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
